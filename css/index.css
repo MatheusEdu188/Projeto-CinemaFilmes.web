@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+li{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+table{
+    border: 1px solid rgb(75, 75, 75);
+    border-collapse: collapse;
+    
+}
+
+td, th{
+    padding: 10px;
+    border: 1px solid rgb(75, 75, 75);
+}
+
+
+/*navbar*/
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(223, 218, 218);
+    
+}
+
+header{
+    padding: 0 20px;
+}
+
+
+.ul-itens-nav{
+    display: flex;
+    align-items: center;
+    justify-content: center
+    ;
+}
+
+
+.li-nav-itens{
+    padding: 15px;
+}
+/*Main*/
+
+
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+#table-main{
+    margin-top: 50px;
+}
+
+
+.section-form{
+    margin-top: 50px;
+    
+}
+
+
+#btn-busca{
+    padding: 15px;
+    font-size: 15px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+#input-busca{
+    width: 400px;
+    height: 50px;
+    font-size: 15px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+
+.form-busca{
+    display: flex;
+}
+
+
+
+.btnRemover{
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 0px;
+    
+}
+
+
+#modal-back{
+    position: fixed;
+    background-color: rgb(83, 83, 83, 0.7);
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+
+
+#modal-body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(224, 224, 224);
+    padding: 50px;
+    flex-direction: column;
+}
+
+
+#form-adc{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.modal-header{
+    display: flex;
+    width: 100%;
+    
+    justify-content: end;
+    margin-bottom: 20px;
+}
+
+
+#fechar-modal{
+    font-size: 25px;
+    cursor: pointer;
+
+}
+
+
+#btnAdc{
+    cursor: pointer;
+}
+
+

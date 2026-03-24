@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <nav>
+        <header>
+            <h1>Cinema</h1>
+        </header>
+        <ul class="ul-itens-nav">
+            <li class="li-nav-itens"><a href="./index.html">Home</a></li>
+            <li class="li-nav-itens" id="btnAdc">Adicionar Filme</li>
+            <li class="li-nav-itens"><a href="#">Sair</a></li>
+        </ul>
+    </nav>
+    <main>
+        <article>
+            <section class="section-form">
+                <form class="form-busca" action="">
+                    <input id="input-busca" type="text" placeholder="Ex: Vingadores, Carros... etc">
+                    
+                </form>
+            </section>
+            <table id="table-main">
+                <tr>
+                    <th>Id</th>
+                    <th>Titulo</th>
+                    <th>Genero</th>
+                    <th>Ano</th>
+                    <th>Duração</th>
+                </tr>
+                
+                
+            </table>
+        </article>
+
+
+        <div id="modal-back">
+            <div id="modal-body">
+                <header class="modal-header"><span id="fechar-modal">X</span></header>
+                <form id="form-adc" action="">
+                    <label for="titulo">Digite um titulo:</label>
+                    <input id="input-adc-titulo" type="text" required placeholder="Ex: Até o Ultimo Homen">
+                    <label for="genero">Genero</label>
+                    <input id="input-adc-genero" type="text" placeholder="Ex: Ação" required>
+                    <label for="ano">Data de Lançamento</label>
+                    <input id="input-data" type="date" required>
+                    <label for="duracao">Duração</label>
+                    <input id="input-duracao" type="number" required>
+                    <button id="btnAdcFilme">Adicionar</button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
